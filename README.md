@@ -37,7 +37,7 @@ The original raw file (`data/ecommerce_orders_raw.csv`, 403 rows) intentionally 
 
 > **Note on Power BI:** this project's Python development environment cannot run Power BI Desktop (a Windows-only application). The `powerbi/` folder contains everything needed to build the real dashboard yourself: the cleaned dataset, exact DAX formulas with independently validated expected results, a target-layout mockup image, and a full step-by-step guide (`powerbi/powerbi_stepbystep.md`).
 
-## Data Cleaning Process (Task 3)
+## Data Cleaning Process 
 Performed in `notebooks/task3_data_preparation.py`:
 1. Inspected the raw dataset (403 rows, 15 columns) - checked shape, dtypes, and missing values
 2. Filled missing values in `customer_age`, `customer_rating`, `delivery_days`, and `total_amount` with each column's median
@@ -47,14 +47,14 @@ Performed in `notebooks/task3_data_preparation.py`:
 
 **Result:** 403 rows -> 400 clean rows, 0 missing values, 0 duplicates.
 
-## Exploratory Data Analysis (Task 4)
+## Exploratory Data Analysis 
 Performed in `notebooks/task4_eda.py`. Highlights:
 - Descriptive statistics and category/city/payment-method breakdowns
 - Correlation analysis across all numeric variables (see `visualizations/chart7_correlation_heatmap.png`)
 - **Key finding:** order quantity correlates with order value (r=0.72) far more strongly than unit price does (r=0.26)
 - Outlier detection using the IQR method, done **per product category** rather than globally - this avoided falsely flagging normal Electronics purchases (which are naturally higher-priced) while still catching genuine high-quantity outliers in cheaper categories
 
-## Visualizations (Task 5)
+## Visualizations
 7 charts in `visualizations/` (exceeds the required 5):
 1. Line chart - Monthly Sales Trend
 2. Bar chart - Total Sales by Category
@@ -64,7 +64,7 @@ Performed in `notebooks/task4_eda.py`. Highlights:
 6. Pie chart - Orders by Payment Method
 7. Heatmap - Correlation between numeric variables
 
-## Power BI Dashboard (Task 6)
+## Power BI Dashboard
 See `powerbi/` for the DAX measures, validated expected results, target dashboard mockup (`dashboard_mockup.png`), and step-by-step build guide.
 
 **Dashboard includes:** 4 KPI cards (Total Sales, Total Orders, Average Order Value, Return Rate), 5 visualizations (bar, line, donut, table, bar), and 2 slicers (Category, Payment Method).
@@ -77,7 +77,7 @@ See `powerbi/` for the DAX measures, validated expected results, target dashboar
 | Average Order Value | Rs.7,263 |
 | Return Rate | 9.2% |
 
-## Key Insights (Task 7)
+## Key Insights
 1. **Electronics dominates revenue** (Rs.1,519,856) despite lower order volume than other categories - driven by high per-unit prices.
 2. **Quantity purchased matters more than unit price** for order value (r=0.72 vs r=0.26) - bundling strategies likely outperform price discounting.
 3. **Sales are geographically concentrated** - Delhi alone leads all cities at Rs.570,617.
