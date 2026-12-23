@@ -1,7 +1,4 @@
-"""
-Task 4: Exploratory Data Analysis (EDA)
-Dataset: ecommerce_orders_cleaned.csv
-"""
+
 import pandas as pd
 import numpy as np
 
