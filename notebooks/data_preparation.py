@@ -1,13 +1,4 @@
-"""
-Task 3: Dataset Selection & Data Preparation
-Dataset: E-Commerce Orders (ecommerce_orders_raw.csv)
 
-Domain chosen: E-commerce / Customer Analytics - 403 order-level records
-covering customer demographics, product category, pricing, discounts,
-payment method, delivery time, ratings, and returns. This single, rich
-table supports the full range of EDA, visualization, and dashboard work
-required across the rest of the capstone.
-"""
 import pandas as pd
 
 df = pd.read_csv("/Users/hrihtikrahul/Desktop/InternNova Internship/week 6/project_repo/data/ecommerce_orders_raw.csv")
