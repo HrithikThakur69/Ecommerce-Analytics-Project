@@ -1,9 +1,4 @@
-"""
-Task 5: Data Visualization
-Dataset: ecommerce_orders_cleaned.csv
-Creates 6 visualizations (exceeds the required 5) covering sales trends,
-category comparison, distribution, relationships, and returns.
-"""
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
